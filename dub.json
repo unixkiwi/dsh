@@ -1,0 +1,9 @@
+{
+	"description": "A minimal shell written in D for a coding challenge.",
+	"license": "MIT",
+	"authors": [
+		"unixkiwi"
+	],
+	"copyright": "Copyright © 2026, unixkiwi",
+	"name": "dsh"
+}
